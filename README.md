@@ -2,6 +2,8 @@
 [![Paper](https://img.shields.io/badge/cs.CV-Paper-b31b1b?logo=arxiv&logoColor=red)](https://arxiv.org/abs/2608.04210)
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 
+<i>This repository contains a re-implementation of the codebase. The initial version is subject to a protected license that restricts redistribution. </i>
+
 **ECCV 2026**
 <div>
   <a href="https://suikei-wang.github.io/">Ruiqi Wang</a><sup>1,2*</sup>,
